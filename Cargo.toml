@@ -1,0 +1,18 @@
+[package]
+name = "SigmaOS-start-stop-daemon"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics"
+
+[lib]
+name = "sigmaos_ssd"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-start-stop-daemon"
+path = "src/main.rs"
+
+[dependencies]
+
+[workspace]

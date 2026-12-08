@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-start-stop-daemon"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics"
+upstream = []
+
+[contract]
+provides = ["sigmaos-start-stop-daemon"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "runtime integration"

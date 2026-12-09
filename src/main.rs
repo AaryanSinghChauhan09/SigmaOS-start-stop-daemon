@@ -135,6 +135,10 @@ fn main() -> ExitCode {
     };
     match result {
         Ok(()) => ExitCode::SUCCESS,
+        Err(SsdError::NotRunning(_)) if action == "status" => {
+            // LSB status contract: 3 = program is not running
+            ExitCode::from(3)
+        }
         Err(e) => {
             eprintln!("sigmaos-start-stop-daemon: {e}");
             ExitCode::FAILURE

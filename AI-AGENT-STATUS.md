@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-start-stop-daemon
 - **Description:** Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics
-- **Implementation:** Rust crate — 2 source file(s), ~340 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~344 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (26 minutes ago)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** start-stop-daemon: LSB exit code 3 for --status not-running (3 hours ago)
+- **Working tree:** clean
 
 ## Connection status
 

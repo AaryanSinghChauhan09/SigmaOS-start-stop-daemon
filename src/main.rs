@@ -8,18 +8,23 @@ use std::process::ExitCode;
 
 use sigmaos_ssd::{find_pid, start, stop, SsdError};
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-start-stop-daemon [options] --start|--stop|--status|--restart --exec CMD [ARGS]\n\
+const USAGE: &str = "usage: sigmaos-start-stop-daemon [options] --start|--stop|--status|--restart --exec CMD [ARGS]\n\
          \x20 options:\n\
          \x20  --pidfile FILE     pid file (enables --name lookup fallback)\n\
          \x20  --name NAME        process name for /proc scan\n\
          \x20  --start/--stop/--status/--restart\n\
          \x20  --exec CMD [ARGS]  command to run on --start\n\
          \x20  --oknodo            exit 0 if already running / not running\n\
-         \x20  -h                  this help"
-    );
+         \x20  -h                  this help";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
@@ -49,7 +54,7 @@ fn main() -> ExitCode {
                 break;
             }
             "--oknodo" => oknodo = true,
-            "-h" | "--help" => usage(),
+            "-h" | "--help" => help(),
             a if a.starts_with('-') => usage(),
             _ => usage(),
         }

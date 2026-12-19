@@ -1,6 +1,6 @@
 ---
 name: sigmaos-start-stop-daemon-maintenance
-description: Maintain SigmaOS-start-stop-daemon (system): Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics
+description: "Maintain SigmaOS-start-stop-daemon (system): Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics"
 ---
 
 # SigmaOS-start-stop-daemon Maintenance & Parity Skill

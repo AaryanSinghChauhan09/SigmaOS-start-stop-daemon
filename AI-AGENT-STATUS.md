@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-start-stop-daemon
 - **Description:** Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics
-- **Implementation:** Rust crate — 2 source file(s), ~344 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~349 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** start-stop-daemon: LSB exit code 3 for --status not-running (2026-12-09)
+- **Last commit:** docs: add Debian-edition readiness section to STATUS.md (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
@@ -43,3 +43,7 @@ Fleet-wide rules (apply to every change in this repo):
 - Never commit secrets/keys/tokens — env vars or a secret manager only.
 - Component docs live in the GitHub Wiki; this file is generated status,
   not prose documentation.
+- SigmaOS ships Arch-derived and Debian-derived (trixie) tracks. For
+  Debian-edition work follow the readiness gates in `STATUS.md`
+  (§4.1/§4.1a): d-i preseed parity, `--dry-run`-first destructive ops,
+  lintian/piuparts gates, signed `InRelease`, snapshot pinning.

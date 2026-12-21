@@ -1,12 +1,12 @@
 # Changelog
 
-All notable changes to `SigmaOS-start-stop-daemon` are documented in this file.
+## Unreleased
 
-The format is based on Keep a Changelog, and this project adheres to
-Semantic Versioning for its component contract.
+### Fixed
 
-## [Unreleased]
+- --help prints usage to stdout and exits 0 (2026-12-15, `d5a8a36`)
 
-### Added
+### Changed
 
-- Initial SigmaOS component implementation: Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics.
+- start-stop-daemon: LSB exit code 3 for --status not-running (2026-12-09, `c24592f`)
+- start-stop-daemon: pidfile lifecycle with zombie-aware liveness (2026-12-08, `af4f515`)

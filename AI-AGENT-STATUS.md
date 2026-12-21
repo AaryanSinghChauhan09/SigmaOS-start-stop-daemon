@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-start-stop-daemon
 - **Description:** Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics
-- **Implementation:** Rust crate — 2 source file(s), ~349 LOC
+- **Implementation:** Rust — 2 source file(s), ~349 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs(readme): regenerate with extracted CLI usage (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 

@@ -4,7 +4,7 @@ Start/stop/status/restart daemons via pidfiles with --background --make-pidfile 
 
 ## Overview
 
-`SigmaOS-start-stop-daemon` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-start-stop-daemon` — Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

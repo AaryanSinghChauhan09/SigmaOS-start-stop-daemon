@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~349 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add Debian-edition readiness section to STATUS.md (2026-12-20)
+- **Last commit:** docs(readme): regenerate with extracted CLI usage (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status

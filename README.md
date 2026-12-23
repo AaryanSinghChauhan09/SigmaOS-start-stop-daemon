@@ -3,7 +3,7 @@
 - **Description:** Start/stop/status/restart daemons via pidfiles with --background --make-pidfile --exec semantics
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~349 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-start-stop-daemon`
 
 ## CLI

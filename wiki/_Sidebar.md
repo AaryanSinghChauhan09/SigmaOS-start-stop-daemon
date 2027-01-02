@@ -1,6 +1,7 @@
 ## SigmaOS-start-stop-daemon
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-start-stop-daemon — Development Plan
 - [start-stop-daemon_Wiki](start-stop-daemon_Wiki.md) — SigmaOS-start-stop-daemon Component Wiki
 
 ## Fleet
